@@ -1,0 +1,213 @@
+.header{
+    margin-top: 90px;
+    background-image: url("C:/Users/Ilyass/Desktop/práctica1/img/logo.jpeg");
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 100vh;
+}
+header{
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    position: relative;
+    height: 100vh;
+}
+.lista {
+    position: relative;
+    width: 100%;
+    text-align: center;
+    padding: 20px ;
+}
+
+.lista ul {
+    display: flex;
+    justify-content: center;
+    gap: 40px;  /*sirve para separar las palabras del navegador y que no estén juntas*/
+}
+
+.lista ul li a {
+    color: green;
+    font-size: 20px;
+    font-weight: bold;
+    text-decoration: none;  /*sirve para quitar el subrayado del enlace*/
+    font-family:sans-serif;
+}
+
+.lista ul li a:hover {
+    color: yellow;
+}
+.Nombre {
+    position: relative;
+    z-index: 10;
+    margin-top: 90px;
+    font-size: 42px;
+    color: green;
+    font-weight: 900;
+    text-align: center;
+    font-family:sans-serif;
+}
+.frase {
+    position: relative;
+    z-index: 10;
+    margin-top: 10px;
+    font-size: 22px;
+    color: green;
+    font-family:sans-serif;
+}
+.p1{
+    font-family: verdana;
+    color:black;
+}
+.p2{
+    font-family: verdana;
+    color:black;
+}
+.p3{
+    font-family: verdana;
+    color:black;
+}
+#sobre{
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    position: relative;
+    height: 100vh; /*sirve para que ocupe toda la página*/
+
+    height: 100;
+    background-image: url("C:/Users/Ilyass/Desktop/práctica1/img/sobre.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+#proyecto{
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    position: relative;
+    height: 100vh;
+
+    height: 100;
+    background-image: url("C:/Users/Ilyass/Desktop/práctica1/img/sobre.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+#habilidad{
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    position: relative;
+    height: 100vh;
+
+    height: 100;
+    background-image: url("C:/Users/Ilyass/Desktop/práctica1/img/sobre.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+#Formulario{
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    position: relative;
+    height: 100vh;
+
+    height: 100;
+    background-image: url("C:/Users/Ilyass/Desktop/práctica1/img/sobre.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+#contacto{
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    position: relative;
+    height: 100vh;
+
+    height: 100;
+    background-image: url("C:/Users/Ilyass/Desktop/práctica1/img/contact.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+#sobre .contenedor img {
+    border-radius: 15px;  /*sirve para que el borde se redondee más*/
+}
+.redes {
+    margin-top: 40px;
+    text-align: center;
+}
+
+.redes a {
+    display: inline-block;
+    margin: 5px 10px;
+    color: black;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.redes a:hover {
+    color: blueviolet;
+}
+.form label {
+    font-weight:lighter;
+    display: block;
+    margin-top: 12px;
+}
+.form input{
+        width: 100%;
+        padding: 8px;
+        border: 3px solid cyan;
+        border-radius: 8px;
+        margin-top: 10px;
+}
+.redes a{
+    display: flex;
+    flex-direction:row;
+    justify-content:center;
+    align-items: center;
+}
+.flecha{
+    position: fixed;  /*sirve para que se quede como por así decirle quieta en la página*/
+    bottom: 20px;
+    right: 20px;
+    background: red;
+    color: white;
+    padding: 15px 15px;
+    font-size: 30px;
+    border-radius: 50%; /*sirve para hacer el circulo que rodea a la flecha, la flecha la he buscado en google y la he copiado*/
+    text-decoration: none;
+}
+.flecha:hover {
+    background: yellow;
+}
+.contenedor{
+    width: 1000px;
+    height: 500px;
+    border: 5px solid black;
+    margin:auto;
+    background-color: white;
+    display: flex;
+}
+.default{
+    display: flex;
+    border: 3px solid burlywood;
+    border-radius: 8px;
+    align-items: center;
+    justify-content: center;
+    margin-top: 120px;
+}
+.default td {
+    border: 3px solid cyan;
+    border-radius: 8px;
+}
+td:hover {
+    color:mediumslateblue;  /*sirve para que al pasar el ratón se coloree la palabra de ese color selecionado*/
+}
